@@ -19,15 +19,15 @@ function Hero() {
 
           <p className="mt-4 text-lg">
             <span className="text-foreground">
-              {lang === 'pt' ? 'Engenheira de Software na ' : 'Software Engineer at '}
+              {lang === 'pt' ? 'Engenheira de Software no ' : 'Software Engineer at '}
             </span>
             <a
-              href="https://integrationconsulting.com/en/"
+              href="https://www.itau.com.br/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-rose underline-offset-4 transition-colors hover:text-foreground hover:underline"
             >
-              @IntegrationConsulting
+              @Itaú Unibanco
             </a>
           </p>
 

@@ -1,10 +1,11 @@
-import { Cloud, Database, HardDrive, Terminal } from 'lucide-react'
-import { FaFileExcel, FaJava } from 'react-icons/fa'
+import { ChartColumn, Cloud, Database, HardDrive, Infinity as InfinityIcon, Lightbulb, Smartphone, Terminal, Workflow } from 'lucide-react'
+import { FaAws, FaFileExcel, FaJava } from 'react-icons/fa'
 import {
   SiDocker,
   SiDotnet,
   SiExpo,
   SiFastapi,
+  SiGit,
   SiGo,
   SiJavascript,
   SiNodedotjs,
@@ -28,6 +29,13 @@ export const SKILL_ICONS = {
   'Microsoft Excel': FaFileExcel,
   'SQL': Database,
   'Azure': Cloud,
+  'AWS': FaAws,
+  'DevOps': InfinityIcon,
+  'Mobile Applications': Smartphone,
+  'Design Thinking': Lightbulb,
+  'Software Architecture': Workflow,
+  'Git': SiGit,
+  'Data Analysis': ChartColumn,
   'CMD': Terminal,
   'Cloud': Cloud,
   'Hardware': HardDrive,

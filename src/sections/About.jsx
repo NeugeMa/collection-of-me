@@ -1,7 +1,8 @@
 import { Cloud, Database } from 'lucide-react'
 import { SiDocker, SiDotnet, SiGo, SiNodedotjs, SiPython, SiReact, SiTypescript } from 'react-icons/si'
-import GitHubRepos from '../components/GitHubRepos'
+import ProjectPost from '../components/ProjectPost'
 import { useLanguage } from '../hooks/useLanguage.jsx'
+import { PROJECT_POSTS } from '../lib/projectPosts'
 
 const SKILLS = [
   { name: 'React', Icon: SiReact },
@@ -39,6 +40,11 @@ const COPY = {
       'Também tenho nível avançado de inglês e conhecimento básico de espanhol, sempre buscando ampliar meus horizontes culturais e profissionais.',
   },
 }
+
+// Two posts per row
+const POST_ROWS = Array.from({ length: Math.ceil(PROJECT_POSTS.length / 2) }, (_, index) =>
+  PROJECT_POSTS.slice(index * 2, index * 2 + 2),
+)
 
 function About() {
   const { lang } = useLanguage()
@@ -84,7 +90,18 @@ function About() {
           </div>
         </div>
 
-        <GitHubRepos />
+        <div className="mt-16 flex flex-col gap-6">
+          {POST_ROWS.map((row) => (
+            <div
+              key={row[0].id}
+              className="grid grid-cols-1 gap-6 md:grid-cols-2 md:grid-rows-[repeat(5,auto)_1fr] md:gap-y-0"
+            >
+              {row.map((post, column) => (
+                <ProjectPost key={post.id} column={column} {...post} />
+              ))}
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   )

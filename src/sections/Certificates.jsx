@@ -55,7 +55,7 @@ function Certificates() {
                 <p className="text-[11px] tracking-widest text-muted uppercase">
                   {certificate.issuer} · {certificate.date[lang]}
                 </p>
-                <h3 className="text-base font-semibold text-foreground">
+                <h3 className="font-sans! text-base font-semibold text-foreground">
                   {certificate.title[lang]}
                 </h3>
               </Card>
